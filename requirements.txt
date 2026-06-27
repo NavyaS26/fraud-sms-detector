@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pandas
+numpy
+requests
+python-whois
+scikit-learn
+transformers
+sentence-transformers
+torch
+playwright
+beautifulsoup4
+lxml
+joblib
+tqdm
